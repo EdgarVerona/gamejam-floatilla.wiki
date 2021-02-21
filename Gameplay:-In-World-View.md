@@ -9,3 +9,4 @@ This screen should show:
 * Interaction prompts
 * Any UI around which devices are activated/on cooldown
 
+![](/EdgarVerona/gamejam-floatilla/blob/master/_docs/mainview_sketch.png?raw=true)
