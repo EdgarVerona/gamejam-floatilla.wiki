@@ -12,3 +12,13 @@ To make players feel the tension of balancing the needs of the many and the need
 
 * Natural and/or man-made dangers on the trip
 * Balancing the need to continue traveling and take on more passengers with the need to feed your population and keep morale high
+
+**ABOUT THE WIKI**
+
+I've divided the wiki into a few sections:
+
+* **Mechanics**, describing how systems work that will need to be built for the game to function
+* **Encounters**, which describe the design goal of tasks that players will need to accomplish built by/using the mechanics
+* **Gameplay**, describing how the user interfaces with the game in more detail (including interface sketches, controls etc...)
+
+There are also pages prefixed with "**Stretch**": I don't consider those core to the initial experience, but are ideas that could be interesting to explore later.
