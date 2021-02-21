@@ -14,3 +14,19 @@ I could see similarly for this game.  Here are some options:
   * Where player choices are made in an encounter, prose could help give the emotional impact of decisions.  These could be paired with actual consequences for people on the floatilla, or the floatilla itself.
 * Endgame Epilogue
   * See Mechanic: End Game for more info
+
+**Hope Levels and Personality Type**
+
+* Game keeps track of all People encountered and what happens to them when they are around
+* People keep particular track of who they joined with, who they were on same boat as - if something happens to those people, they make note of it
+* People keep track of when they had low morale, or when their ship or the whole floatilla reached dangerous HP levels
+* People keep track of positive events, like an expedition they went on that was successful or when a cannon that they manned destroyed a pirate ship
+* When a person dies, game keeps track of situations around the death
+* At end of game, get narration of each person and what happened to them
+
+* People can be clicked on to see their "journal" - generated dialog of what happened to them when, and how they "felt" based on their personality and "hope" level.
+* Hope levels change with significant events
+  * Current hope level when an event happens affects the demeanor of the journal entry for that event.
+  * Hope level can affect rate of change of morale for that person
+  * Hope level rate of change can be affected by personality (for instance, a "pessimistic" character may have smaller positive and greater negative changes
+  * Hope level reaches 0%, that person may throw themselves overboard
