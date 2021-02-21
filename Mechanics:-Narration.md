@@ -30,3 +30,17 @@ I could see similarly for this game.  Here are some options:
   * Hope level can affect rate of change of morale for that person
   * Hope level rate of change can be affected by personality (for instance, a "pessimistic" character may have smaller positive and greater negative changes
   * Hope level reaches 0%, that person may throw themselves overboard
+
+**End Game Narration - Epilogue**
+
+When the game is over - win or lose - I'd like to see a prosey epilogue.
+
+Players get a summary of:
+
+* The people encountered and what happened to them
+  * A timeline of encounters, major events?  Births, deaths?  Life afterwords, if they survived?
+  * A memorial plaque or funeral plot for those who died, showing when and how?
+  * A generate narrative epilogue for each surviving person, based on the events that happened to them and their ending morale/other stats
+* Show a summary of what happens to *you* as the leader of the floatilla (based on your decisions if Reputation Tags are added)
+
+If the floatilla is destroyed, this should be reflected in the endgame vs. the crew finding a new life for themselves of course.
