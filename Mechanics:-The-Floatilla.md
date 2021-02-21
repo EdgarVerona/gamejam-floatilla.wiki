@@ -4,9 +4,9 @@ The floatilla will be the main entity under your direct control in the game.  It
 
 **How do I control it?**
 
-* **Engines **attached to ships within the floatilla will allow you to push the floatilla in a cardinal direction
-* A **rudder **will allow you to rotate the floatilla
-* **Cannons **attached to ships within the floatilla will allow you to defend yourself by firing at dangers
+* **Engines**attached to ships within the floatilla will allow you to push the floatilla in a cardinal direction
+* A **rudder** will allow you to rotate the floatilla
+* **Cannons** attached to ships within the floatilla will allow you to defend yourself by firing at dangers
 * All controls will depend on whether or not a Person is assigned the job of manning that control.  If a cannon is not manned, for example, it will not fire.  If the rudder is not manned, the ship cannot be rotated.
 * Players will have a way of assigning people to one of the many Jobs on the floatilla:
   * Manning Engines/Cannon/Rudder
