@@ -52,3 +52,5 @@ Towers have:
 * Telegraph time before firing
 * Time to recharge (include recharge meter)
 * Cannon damage
+
+![](/EdgarVerona/gamejam-floatilla/blob/master/_docs/river_chain_sketch.png?raw=true)
