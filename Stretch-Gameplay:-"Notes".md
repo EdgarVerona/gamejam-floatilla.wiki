@@ -1,0 +1,1 @@
+V1 is going to be fairly linear, having notes for where to explore won't matter unless the game becomes more "open world"
