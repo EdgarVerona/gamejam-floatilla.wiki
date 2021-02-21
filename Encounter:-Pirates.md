@@ -48,3 +48,5 @@ Could have multiple archetypes of pirate ships:
 * Enemies with firing ability only on one side of their ship
 * Close fire enemies
 * Suicidal/ramming enemies?
+
+![](/EdgarVerona/gamejam-floatilla/blob/master/_docs/ship_sketch.png?raw=true)
