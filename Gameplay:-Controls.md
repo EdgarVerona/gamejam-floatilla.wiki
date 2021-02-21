@@ -1,8 +1,8 @@
-WASD = Strafe cardinal left/right/up/down based on engines in that direction, and overall size of floatilla
-Q/E = Rotate with rudder (slower with larger floatilla size)
-Spacebar = Fire all manned cannons
-Esc = Menu/settings
-B = Boat Management
+* WASD = Strafe cardinal left/right/up/down based on engines in that direction, and overall size of floatilla
+* Q/E = Rotate with rudder (slower with larger floatilla size)
+* Spacebar = Fire all manned cannons
+* Esc = Menu/settings
+* B = Boat Management
 
 Dual Sticks for direction of thrust and firing cannons?
 
