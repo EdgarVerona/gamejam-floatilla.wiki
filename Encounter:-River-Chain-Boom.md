@@ -40,3 +40,15 @@ So that the player encounters a high risk, high reward choice - one that may als
   * You may encounter some moral choice dialogs, such as:
     * You find a prison in the basement under the wreckage, with starving children in cages.  Do you take them with you?
     * You find one of the guards of the tower, still alive.  Do you spare his life and leave him, take him with you, kill him?
+
+**Design Details: Boom Towers**
+
+Towers have:
+
+* Inventory of rewards
+* Possible triggers for choice events
+* Max/Current HP
+* Maximum shooting range/radius
+* Telegraph time before firing
+* Time to recharge (include recharge meter)
+* Cannon damage
